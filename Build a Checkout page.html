@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Checkout Page</title>
+</head>
+
+<body>
+    <h1>Checkout</h1>
+    <section>
+        <h2>Your Cart</h2>
+        <img src="https://cdn.freecodecamp.org/curriculum/labs/cube.jpg" alt="rubix cube">
+        <p>Superior Rubix Cube</p>
+        <p>$12.99 + $2.99 Shipping and Handling</p>
+        <p>Order Total: $17.05</p>
+    </section>
+    <section>
+        <h2>Payment Information</h2>
+        <form>
+            <label  
+            for="card-name">Cardholder Name:<span aria-hidden="true">*</span>
+            </label>
+            <input 
+                required
+                id="card-name" 
+                name="card-name" 
+                type="text">
+            <label 
+            for="card-number">Card Number:
+            <span aria-hidden="true">*</label>
+            <input
+                required
+                id="card-number"
+                name="card-number"
+                type="text"
+    aria-describedby="card-number-help">
+            <p id="card-number-help">Please enter your 16-digit card number with no spaces or dashes.</p>
+            <label  
+for="expiration-date">Expiration Date: <span aria-hidden="true">*</label>
+            <input 
+                required
+                id="expiration-date" 
+                name="expiration-date" 
+                type="text"
+                placeholder="MM/YY">
+            <label for="cvv">CVV:<span aria-hidden="true">*</label>
+            <input 
+                required
+                id="cvv" 
+                name="cvv" 
+                type="text">
+            <button type="button">Place Order</button>
+        </form>
+    </section>
+</body>
+
+</html>
